@@ -126,3 +126,4 @@ app.UseAuthorization(); // Chiamato una sola volta
 app.MapControllers();
 
 app.Run();
+// Test per il workflow di GitHub
